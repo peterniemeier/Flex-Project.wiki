@@ -4,7 +4,6 @@ Welcome to the Flex-Project wiki!
 * [live site](https://#/)
 * [Background/Overview](Background)
 * [MVP List](MVP-List)
-* [Schema](Schema)
 * [Sample State](Sample-State)
 * [Wireframes](Wireframes)
 * [Technical Challenges](Technical-Challenges)
