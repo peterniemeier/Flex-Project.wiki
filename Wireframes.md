@@ -1,4 +1,5 @@
-App loads a single page consisting of a main nav and the Google Maps API element.
+![](https://github.com/peterniemeier/test/blob/master/ui1.jpg)
 
-A toilet show page reveals a modal consisting of the toilet data and the ability for logged-in users to comment and rate.
+![](https://github.com/peterniemeier/test/blob/master/ui2.jpg)
 
+![](https://github.com/peterniemeier/test/blob/master/ui3.jpg)
