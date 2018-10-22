@@ -1,7 +1,7 @@
 ## Backend: MongoDB/Express
 **Technical challenges:**
 * Connecting the map markers and the data they contain to the MongoDB database
-* Frontend: React/Node.js
+## Frontend: React/Node.js
 **Technical challenges:**
 * Reading data from MongoDB database and organizing for display
 * Fetching data to build a marker for each toilet, bathroom
